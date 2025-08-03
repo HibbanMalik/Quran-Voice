@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quran Audio - Listen</title>
+  <link rel="stylesheet" href="Quran.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="top-buttons">
+      <a href="index.html" class="nav-button small">← Back to Home</a>
+      <h1>🎧 Listen to the Quran</h1>
+    </div>
+  </header>
+
+  <div class="controls">
+    <input type="text" id="surahSearch" placeholder="Search Surah..." />
+    <select id="surahSelect"></select>
+    <select id="reciterSelect">
+      <option value="ar.alafasy">Mishary Rashid Alafasy</option>
+      <option value="ar.abdulbasitmurattal">Abdul Basit Abdul Samad</option>
+      <option value="ar.husary">Mahmoud Khalil Al-Husary</option>
+    </select>
+    <button onclick="loadSurah()">Load Surah</button>
+  </div>
+
+  <div id="verseContainer"></div>
+
+  <footer>
+    <p>May Allah bless you 🌙</p>
+  </footer>
+
+  <script src="Quran.js"></script>
+</body>
+</html>

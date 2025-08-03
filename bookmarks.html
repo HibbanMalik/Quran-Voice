@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bookmarks - Quran Voice</title>
+    <link rel="stylesheet" href="bookmarks.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="top-buttons">
+            <a href="index.html" class="nav-button small">← Back to Home</a>
+            <h1>⭐ My Bookmarks</h1>
+        </div>
+    </header>
+
+    <div class="bookmarks-container">
+        <div class="bookmarks-header">
+            <h2>Your Saved Favorites</h2>
+            <div class="bookmarks-stats">
+                <span id="totalBookmarks">0</span> total bookmarks
+            </div>
+        </div>
+
+        <div class="bookmarks-tabs">
+            <button class="tab-btn active" data-tab="surahs">📖 Surahs</button>
+            <button class="tab-btn" data-tab="ayahs">📝 Ayahs</button>
+            <button class="tab-btn" data-tab="all">📚 All</button>
+        </div>
+
+        <div class="bookmarks-content">
+            <div class="tab-content active" id="surahs-tab">
+                <div class="bookmarks-list" id="surahsList">
+                    <div class="empty-state">
+                        <div class="empty-icon">📖</div>
+                        <h3>No Surahs Bookmarked</h3>
+                        <p>Start listening to the Quran and add your favorite Surahs to this list.</p>
+                        <a href="../Quran/Quran.html" class="browse-btn">Browse Quran</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="ayahs-tab">
+                <div class="bookmarks-list" id="ayahsList">
+                    <div class="empty-state">
+                        <div class="empty-icon">📝</div>
+                        <h3>No Ayahs Bookmarked</h3>
+                        <p>Mark your favorite Ayahs while listening to the Quran.</p>
+                        <a href="../Quran/Quran.html" class="browse-btn">Browse Quran</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="all-tab">
+                <div class="bookmarks-list" id="allList">
+                    <div class="empty-state">
+                        <div class="empty-icon">⭐</div>
+                        <h3>No Bookmarks Yet</h3>
+                        <p>Your favorite Surahs and Ayahs will appear here.</p>
+                        <a href="../Quran/Quran.html" class="browse-btn">Start Exploring</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bookmarks-actions">
+            <button id="clearAllBookmarks" class="action-btn danger">🗑️ Clear All Bookmarks</button>
+            <button id="exportBookmarks" class="action-btn secondary">📤 Export Bookmarks</button>
+        </div>
+    </div>
+
+    <!-- Confirmation Modal -->
+    <div class="modal" id="confirmModal">
+        <div class="modal-content">
+            <h3>Confirm Action</h3>
+            <p id="modalMessage">Are you sure you want to perform this action?</p>
+            <div class="modal-actions">
+                <button id="confirmAction" class="modal-btn danger">Confirm</button>
+                <button id="cancelAction" class="modal-btn secondary">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Keep your spiritual journey organized 🌙</p>
+    </footer>
+
+    <script src="bookmarks.js"></script>
+</body>
+</html> 

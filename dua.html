@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dua & Zikr - Quran Voice</title>
+    <link rel="stylesheet" href="dua.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="top-buttons">
+            <a href="index.html" class="nav-button small">← Back to Home</a>
+            <h1>🤲 Dua & Zikr</h1>
+        </div>
+    </header>
+
+    <div class="search-section">
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search duas and zikr..." class="search-input">
+            <button id="searchBtn" class="search-btn">🔍</button>
+        </div>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="daily">Daily</button>
+            <button class="filter-btn" data-category="morning">Morning</button>
+            <button class="filter-btn" data-category="evening">Evening</button>
+            <button class="filter-btn" data-category="protection">Protection</button>
+            <button class="filter-btn" data-category="forgiveness">Forgiveness</button>
+        </div>
+    </div>
+
+    <div class="dua-container">
+        <div class="loading-spinner" id="loadingSpinner">
+            <div class="spinner"></div>
+            <p>Loading duas...</p>
+        </div>
+        
+        <div class="dua-grid" id="duaGrid">
+            <!-- Duas will be populated here -->
+        </div>
+    </div>
+
+    <div class="favorites-section">
+        <h3>⭐ My Favorites</h3>
+        <div class="favorites-grid" id="favoritesGrid">
+            <!-- Favorite duas will be shown here -->
+        </div>
+    </div>
+
+    <div class="quick-actions">
+        <h3>Quick Actions</h3>
+        <div class="action-buttons">
+            <button class="action-btn" id="morningBtn">🌅 Morning Adhkar</button>
+            <button class="action-btn" id="eveningBtn">🌆 Evening Adhkar</button>
+            <button class="action-btn" id="protectionBtn">🛡️ Protection Duas</button>
+            <button class="action-btn" id="forgivenessBtn">🙏 Forgiveness</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>May Allah accept your supplications 🤲</p>
+    </footer>
+
+    <script src="dua.js"></script>
+</body>
+</html> 

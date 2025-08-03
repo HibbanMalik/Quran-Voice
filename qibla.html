@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qibla Finder - Quran Voice</title>
+    <link rel="stylesheet" href="qibla.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="top-buttons">
+            <a href="index.html" class="nav-button small">← Back to Home</a>
+            <h1>🧭 Qibla Finder</h1>
+        </div>
+    </header>
+
+    <div class="qibla-container">
+        <div class="compass-section">
+            <div class="compass-wrapper">
+                <div class="compass" id="compass">
+                    <div class="compass-face">
+                        <div class="compass-needle" id="needle">
+                            <div class="needle-north">N</div>
+                            <div class="needle-south">S</div>
+                        </div>
+                        <div class="compass-markings">
+                            <div class="marking n">N</div>
+                            <div class="marking ne">NE</div>
+                            <div class="marking e">E</div>
+                            <div class="marking se">SE</div>
+                            <div class="marking s">S</div>
+                            <div class="marking sw">SW</div>
+                            <div class="marking w">W</div>
+                            <div class="marking nw">NW</div>
+                        </div>
+                    </div>
+                    <div class="qibla-indicator" id="qiblaIndicator">
+                        <div class="qibla-arrow">🕋</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="compass-info">
+                <div class="info-card">
+                    <h3>Current Direction</h3>
+                    <div class="direction-display" id="currentDirection">--</div>
+                </div>
+                <div class="info-card">
+                    <h3>Qibla Direction</h3>
+                    <div class="direction-display" id="qiblaDirection">--</div>
+                </div>
+                <div class="info-card">
+                    <h3>Angle to Qibla</h3>
+                    <div class="direction-display" id="qiblaAngle">--°</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls-section">
+            <button id="startCompass" class="control-btn primary">🎯 Start Compass</button>
+            <button id="calibrateCompass" class="control-btn secondary">🔄 Calibrate</button>
+            <div class="status-message" id="statusMessage"></div>
+        </div>
+
+        <div class="location-section">
+            <h3>Location Settings</h3>
+            <div class="location-inputs">
+                <div class="input-group">
+                    <label for="latitude">Latitude:</label>
+                    <input type="number" id="latitude" placeholder="Enter latitude" step="any">
+                </div>
+                <div class="input-group">
+                    <label for="longitude">Longitude:</label>
+                    <input type="number" id="longitude" placeholder="Enter longitude" step="any">
+                </div>
+            </div>
+            <button id="getCurrentLocation" class="control-btn secondary">📍 Use My Location</button>
+        </div>
+
+        <div class="instructions">
+            <h3>How to Use</h3>
+            <div class="instruction-steps">
+                <div class="step">
+                    <span class="step-number">1</span>
+                    <p>Allow location access or enter your coordinates</p>
+                </div>
+                <div class="step">
+                    <span class="step-number">2</span>
+                    <p>Hold your device flat and level</p>
+                </div>
+                <div class="step">
+                    <span class="step-number">3</span>
+                    <p>Point the red arrow (N) towards North</p>
+                </div>
+                <div class="step">
+                    <span class="step-number">4</span>
+                    <p>Follow the 🕋 indicator to face the Qibla</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>May Allah guide you to the right path 🌙</p>
+    </footer>
+
+    <script src="qibla.js"></script>
+</body>
+</html> 

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prayer Times - Quran Voice</title>
+    <link rel="stylesheet" href="prayer.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="top-buttons">
+            <a href="index.html" class="nav-button small">← Back to Home</a>
+            <h1>🕋 Prayer Times</h1>
+        </div>
+    </header>
+
+    <div class="location-section">
+        <button id="getLocation" class="location-btn">📍 Get My Location</button>
+        <div id="locationStatus" class="location-status"></div>
+    </div>
+
+    <div class="prayer-container">
+        <div class="date-display">
+            <div id="currentDate" class="current-date"></div>
+            <div id="hijriDate" class="hijri-date"></div>
+        </div>
+
+        <div class="prayer-times" id="prayerTimes">
+            <div class="prayer-card">
+                <div class="prayer-name">Fajr</div>
+                <div class="prayer-time" id="fajr">--:--</div>
+                <div class="prayer-status" id="fajr-status">Upcoming</div>
+            </div>
+            <div class="prayer-card">
+                <div class="prayer-name">Sunrise</div>
+                <div class="prayer-time" id="sunrise">--:--</div>
+                <div class="prayer-status" id="sunrise-status">Upcoming</div>
+            </div>
+            <div class="prayer-card">
+                <div class="prayer-name">Dhuhr</div>
+                <div class="prayer-time" id="dhuhr">--:--</div>
+                <div class="prayer-status" id="dhuhr-status">Upcoming</div>
+            </div>
+            <div class="prayer-card">
+                <div class="prayer-name">Asr</div>
+                <div class="prayer-time" id="asr">--:--</div>
+                <div class="prayer-status" id="asr-status">Upcoming</div>
+            </div>
+            <div class="prayer-card">
+                <div class="prayer-name">Maghrib</div>
+                <div class="prayer-time" id="maghrib">--:--</div>
+                <div class="prayer-status" id="maghrib-status">Upcoming</div>
+            </div>
+            <div class="prayer-card">
+                <div class="prayer-name">Isha</div>
+                <div class="prayer-time" id="isha">--:--</div>
+                <div class="prayer-status" id="isha-status">Upcoming</div>
+            </div>
+        </div>
+
+        <div class="next-prayer" id="nextPrayer">
+            <h3>Next Prayer</h3>
+            <div class="next-prayer-info">
+                <span id="nextPrayerName">--</span>
+                <span id="nextPrayerTime">--:--</span>
+            </div>
+            <div class="countdown" id="countdown">--:--:--</div>
+        </div>
+    </div>
+
+    <div class="settings">
+        <h3>Settings</h3>
+        <div class="setting-group">
+            <label for="calculationMethod">Calculation Method:</label>
+            <select id="calculationMethod">
+                <option value="1">Muslim World League</option>
+                <option value="2">Islamic Society of North America</option>
+                <option value="3">Egyptian General Authority</option>
+                <option value="4">Umm Al-Qura University, Makkah</option>
+                <option value="5">University Of Islamic Sciences, Karachi</option>
+            </select>
+        </div>
+        <div class="setting-group">
+            <label for="asrMethod">Asr Method:</label>
+            <select id="asrMethod">
+                <option value="0">Standard (Shafi, Maliki, Hanbali)</option>
+                <option value="1">Hanafi</option>
+            </select>
+        </div>
+    </div>
+
+    <footer>
+        <p>May Allah accept your prayers 🌙</p>
+    </footer>
+
+    <script src="prayer.js"></script>
+</body>
+</html> 
